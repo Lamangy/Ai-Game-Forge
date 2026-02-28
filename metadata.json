@@ -1,0 +1,5 @@
+{
+  "name": "AI Game Forge",
+  "description": "An autonomous AI-powered browser game creator using multi-agent orchestration and Gemini AI.",
+  "requestFramePermissions": []
+}
